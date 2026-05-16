@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "543353763102",
+    "project_id": "grama-waste-tracker-ba5e9",
+    "storage_bucket": "grama-waste-tracker-ba5e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:543353763102:android:0cb736224c7b2c75d6450f",
+        "android_client_info": {
+          "package_name": "com.gramawastetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEflEBfrAJohbI_BDh-2HN0OzsWl1DZW8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

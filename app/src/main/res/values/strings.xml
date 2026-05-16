@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Grama Waste Tracker</string>
+    <string name="report_blackspot">Report Blackspot</string>
+    <string name="blackspot_image">Blackspot Image</string>
+    <string name="capture_image">Capture Image</string>
+    <string name="description">Description</string>
+    <string name="fetching_location">Fetching location...</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="segregation_guide">Segregation Guide</string>
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="dry_waste">Dry Waste</string>
+    <string name="wet_waste">Wet Waste</string>
+    <string name="success_report">Report submitted successfully!</string>
+    <string name="error_report">Failed to submit report.</string>
+    <string name="location_permission_denied">Location permission is required.</string>
+    <string name="dry_waste_items">• Paper\n• Plastic\n• Metal\n• Glass\n• Rubber\n• Wood</string>
+    <string name="wet_waste_items">• Food Scraps\n• Fruit Peels\n• Vegetables\n• Flowers\n• Coffee Grounds</string>
+    <string name="live_tracking">Live Tractor Tracking</string>
+    <string name="admin_map">Admin Map</string>
+    <string name="welcome_msg">Welcome to Grama Waste Tracker</string>
+    <string name="enter_phone">Enter Phone Number</string>
+    <string name="login_register">Login / Register</string>
+    <string name="alert_msg">Kachara Gaadi is 2 streets away</string>
+</resources>

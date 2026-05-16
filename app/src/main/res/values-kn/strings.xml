@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">ಗ್ರಾಮ ತ್ಯಾಜ್ಯ ಟ್ರ್ಯಾಕರ್</string>
+    <string name="report_blackspot">ಬ್ಲ್ಯಾಕ್‌ಸ್ಪಾಟ್ ವರದಿ ಮಾಡಿ</string>
+    <string name="blackspot_image">ಬ್ಲ್ಯಾಕ್‌ಸ್ಪಾಟ್ ಚಿತ್ರ</string>
+    <string name="capture_image">ಚಿತ್ರ ಸೆರೆಹಿಡಿಯಿರಿ</string>
+    <string name="description">ವಿವರಣೆ</string>
+    <string name="fetching_location">ಸ್ಥಳವನ್ನು ಪಡೆಯಲಾಗುತ್ತಿದೆ...</string>
+    <string name="submit_report">ವರದಿಯನ್ನು ಸಲ್ಲಿಸಿ</string>
+    <string name="segregation_guide">ತ್ಯಾಜ್ಯ ವಿಂಗಡಣೆ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="admin_dashboard">ನಿರ್ವಾಹಕರ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="dry_waste">ಒಣ ತ್ಯಾಜ್ಯ</string>
+    <string name="wet_waste">ಹಸಿ ತ್ಯಾಜ್ಯ</string>
+    <string name="success_report">ವರದಿಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಸಲ್ಲಿಸಲಾಗಿದೆ!</string>
+    <string name="error_report">ವರದಿ ಸಲ್ಲಿಸಲು ವಿಫಲವಾಗಿದೆ.</string>
+    <string name="location_permission_denied">ಸ್ಥಳದ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ.</string>
+    <string name="dry_waste_items">• ಪೇಪರ್\n• ಪ್ಲಾಸ್ಟಿಕ್\n• ಲೋಹ\n• ಗಾಜು\n• ರಬ್ಬರ್\n• ಮರ</string>
+    <string name="wet_waste_items">• ಆಹಾರದ ಉಳಿಕೆಗಳು\n• ಹಣ್ಣಿನ ಸಿಪ್ಪೆಗಳು\n• ತರಕಾರಿಗಳು\n• ಹೂವುಗಳು\n• ಕಾಫಿ ಪುಡಿ</string>
+    <string name="live_tracking">ಲೈವ್ ಟ್ರಾಕ್ಟರ್ ಟ್ರ್ಯಾಕಿಂಗ್</string>
+    <string name="admin_map">ನಿರ್ವಾಹಕರ ನಕ್ಷೆ</string>
+    <string name="welcome_msg">ಗ್ರಾಮ ತ್ಯಾಜ್ಯ ಟ್ರ್ಯಾಕರ್‌ಗೆ ಸುಸ್ವಾಗತ</string>
+    <string name="enter_phone">ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="login_register">ಲಾಗಿನ್ / ನೋಂದಣಿ</string>
+    <string name="alert_msg">ಕಚರಾ ಗಾಡಿ 2 ಬೀದಿಗಳ ದೂರದಲ್ಲಿದೆ</string>
+</resources>
